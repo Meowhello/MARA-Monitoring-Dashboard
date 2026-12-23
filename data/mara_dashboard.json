@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T07:09:52.931177+00:00",
+  "generated_at": "2026-12-23T19:43:06.801477+00:00",
   "company": {
     "name": "MARA Holdings",
     "symbol": "MARA",
@@ -26,21 +26,21 @@
   },
   "latest": {
     "date": "2026-12-23",
-    "realized_mnav": 1.8341,
-    "stock_price": 4.57,
-    "btc_price": 47284.01,
+    "realized_mnav": 1.8924,
+    "stock_price": 4.695,
+    "btc_price": 47081.34,
     "btc_holdings": 20415.0,
     "shares_outstanding": 387406403,
-    "total_asset_value": 965303163.44,
+    "total_asset_value": 961165652.78,
     "btc_per_share": 5.27e-05,
-    "market_cap_proxy": 1770447328.21,
-    "mnav_change_7d_pct": -1.6786,
-    "mnav_change_30d_pct": 5.9548
+    "market_cap_proxy": 1818873128.59,
+    "mnav_change_7d_pct": 1.4455,
+    "mnav_change_30d_pct": 9.3214
   },
   "quick_summary": [
-    "目前 MARA 的 realized mNAV 為 1.83；近 7 天約 下降 1.68%，近 30 天約 上升 5.95%。",
-    "近 30 天 MARA 股價變動約 -18.10%，BTC 價格變動約 -22.70%。",
-    "為避免單日缺值干擾，下方柱狀圖改看最近 7 天平均貢獻；目前影響最大的因子是「BTC 價格」，平均近似貢獻約 -0.95%。",
+    "目前 MARA 的 realized mNAV 為 1.89；近 7 天約 上升 1.45%，近 30 天約 上升 9.32%。",
+    "近 30 天 MARA 股價變動約 -15.86%，BTC 價格變動約 -23.03%。",
+    "為避免單日缺值干擾，下方柱狀圖改看最近 7 天平均貢獻；目前影響最大的因子是「股價」，平均近似貢獻約 +1.09%。",
     "此摘要為規則式自動生成：根據近 7 天、30 天變化與四因子平均貢獻套用固定句型，並非 LLM 生成。"
   ],
   "transactions": [
@@ -7616,27 +7616,27 @@
     },
     {
       "date": "2026-12-23",
-      "btc_price": 47284.01486376,
+      "btc_price": 47081.34473572,
       "btc_holdings": 20415.0,
       "holding_value_usd": 0.0,
-      "stock_price": 4.57000017,
-      "stock_close": 4.57000017,
-      "stock_volume": 0.0,
+      "stock_price": 4.69500017,
+      "stock_close": 4.69500017,
+      "stock_volume": 16651137.0,
       "shares_outstanding": 387406403.0,
-      "total_asset_value": 965303163.4435799,
-      "realized_mnav": 1.83408425,
+      "total_asset_value": 961165652.779787,
+      "realized_mnav": 1.89236176,
       "btc_per_share": 5.27e-05,
-      "market_cap_proxy": 1770447328.2127166,
-      "stock_price_pct": 0.0,
-      "btc_price_pct": 5.0863113,
+      "market_cap_proxy": 1818873128.5877166,
+      "stock_price_pct": 2.73522966,
+      "btc_price_pct": 4.63588728,
       "btc_holdings_pct": 0.0,
       "shares_outstanding_pct": 0.0,
-      "realized_mnav_pct": -4.84012736,
-      "contrib_stock_price": 0.0,
+      "realized_mnav_pct": -1.81644909,
+      "contrib_stock_price": 2.69849068,
       "contrib_shares": 0.0,
-      "contrib_btc_price": -4.96118389,
+      "contrib_btc_price": -4.53163974,
       "contrib_btc_holdings": -0.0,
-      "contrib_total": -4.96118389
+      "contrib_total": -1.83314907
     }
   ],
   "sources": [
