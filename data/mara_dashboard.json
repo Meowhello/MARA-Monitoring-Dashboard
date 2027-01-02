@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T01:59:22.640737+00:00",
+  "generated_at": "2027-01-02T07:41:05.436902+00:00",
   "company": {
     "name": "MARA Holdings",
     "symbol": "MARA",
@@ -26,20 +26,20 @@
   },
   "latest": {
     "date": "2027-01-02",
-    "realized_mnav": 1.7949,
+    "realized_mnav": 1.8075,
     "stock_price": 4.46,
-    "btc_price": 47152.52,
+    "btc_price": 46823.84,
     "btc_holdings": 20415.0,
     "shares_outstanding": 387406403,
-    "total_asset_value": 962618602.29,
+    "total_asset_value": 955908614.82,
     "btc_per_share": 5.27e-05,
     "market_cap_proxy": 1727832572.16,
-    "mnav_change_7d_pct": -3.7515,
-    "mnav_change_30d_pct": -4.2911
+    "mnav_change_7d_pct": -3.0759,
+    "mnav_change_30d_pct": -3.6193
   },
   "quick_summary": [
-    "目前 MARA 的 realized mNAV 為 1.79；近 7 天約 下降 3.75%，近 30 天約 下降 4.29%。",
-    "近 30 天 MARA 股價變動約 -23.37%，BTC 價格變動約 -19.93%。",
+    "目前 MARA 的 realized mNAV 為 1.81；近 7 天約 下降 3.08%，近 30 天約 下降 3.62%。",
+    "近 30 天 MARA 股價變動約 -23.37%，BTC 價格變動約 -20.49%。",
     "為避免單日缺值干擾，下方柱狀圖改看最近 7 天平均貢獻；目前影響最大的因子是「股價」，平均近似貢獻約 -1.34%。",
     "此摘要為規則式自動生成：根據近 7 天、30 天變化與四因子平均貢獻套用固定句型，並非 LLM 生成。"
   ],
@@ -7856,27 +7856,27 @@
     },
     {
       "date": "2027-01-02",
-      "btc_price": 47152.51541932,
+      "btc_price": 46823.83614095,
       "btc_holdings": 20415.0,
       "holding_value_usd": 0.0,
       "stock_price": 4.46000004,
       "stock_close": 4.46000004,
       "stock_volume": 0.0,
       "shares_outstanding": 387406403.0,
-      "total_asset_value": 962618602.2853473,
-      "realized_mnav": 1.79492955,
+      "total_asset_value": 955908614.81757,
+      "realized_mnav": 1.80752903,
       "btc_per_share": 5.27e-05,
       "market_cap_proxy": 1727832572.1583815,
       "stock_price_pct": 0.0,
-      "btc_price_pct": -4.41517049,
+      "btc_price_pct": -5.08144996,
       "btc_holdings_pct": 0.0,
       "shares_outstanding_pct": 0.0,
-      "realized_mnav_pct": 4.61911217,
+      "realized_mnav_pct": 5.3534846,
       "contrib_stock_price": 0.0,
       "contrib_shares": 0.0,
-      "contrib_btc_price": 4.51560657,
+      "contrib_btc_price": 5.21510301,
       "contrib_btc_holdings": -0.0,
-      "contrib_total": 4.51560657
+      "contrib_total": 5.21510301
     }
   ],
   "sources": [
